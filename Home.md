@@ -215,7 +215,7 @@ one from the Albis endpoint, if $forceRenew is true, no cached token exists, or 
 
      {string} $applicationObject.lessee.manager.lastName - lessee's manager last name
 
-     {string} $applicationObject.lessee.manager.salutation - lessee's manager salutation form
+     {number} $applicationObject.lessee.manager.salutation - lessee's manager salutation form
 
      {string} $applicationObject.lessee.manager.street - lessee's manager street
 
